@@ -1,0 +1,12 @@
+{
+  "preToolCall": {
+    "Bash": {
+      "command": "echo 'Before Bash execution'"
+    }
+  },
+  "postToolCall": {
+    "Bash": {
+      "command": "echo 'After Bash execution'"
+    }
+  }
+}

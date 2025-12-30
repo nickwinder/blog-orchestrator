@@ -1,0 +1,13 @@
+{
+  "name": "plugin-name",
+  "description": "Brief description of what this plugin does",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name",
+    "email": "your@email.com"
+  },
+  "homepage": "https://github.com/your-org/blog-orchestrator",
+  "repository": "https://github.com/your-org/blog-orchestrator",
+  "license": "MIT",
+  "keywords": ["blog", "automation", "your-keywords"]
+}

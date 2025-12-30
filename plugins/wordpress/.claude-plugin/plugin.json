@@ -1,0 +1,13 @@
+{
+  "name": "wordpress",
+  "description": "Complete WordPress REST API integration for publishing, media management, taxonomies, comments, and site operations",
+  "version": "2.0.0",
+  "author": {
+    "name": "Nick Winder",
+    "email": "nicholastwinder@gmail.com"
+  },
+  "homepage": "https://github.com/nickwinder/blog-orchestrator",
+  "repository": "https://github.com/nickwinder/blog-orchestrator",
+  "license": "MIT",
+  "keywords": ["wordpress", "blog", "publishing", "rest-api", "cms", "media", "seo"]
+}

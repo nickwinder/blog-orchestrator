@@ -1,0 +1,25 @@
+{
+  "name": "blog-orchestrator",
+  "owner": {
+    "name": "Nick Winder",
+    "email": "nicholastwinder@gmail.com"
+  },
+  "metadata": {
+    "description": "Comprehensive marketplace for blog management and automation workflows",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "wordpress",
+      "source": "wordpress",
+      "description": "Complete WordPress REST API integration for publishing, media, taxonomies, comments, and site operations",
+      "version": "2.0.0",
+      "author": {
+        "name": "Nick Winder"
+      },
+      "category": "publishing",
+      "tags": ["wordpress", "blog", "publishing", "rest-api", "cms", "media", "seo"]
+    }
+  ]
+}

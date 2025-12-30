@@ -1,0 +1,11 @@
+# WordPress Publishing Scripts Dependencies
+
+# HTTP library for API requests
+requests>=2.31.0
+
+# Environment variable management (optional but recommended)
+# Falls back to manual .env parsing if not available
+python-dotenv>=1.0.0
+
+# YAML parsing for front matter
+PyYAML>=6.0

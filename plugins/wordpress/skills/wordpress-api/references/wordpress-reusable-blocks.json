@@ -1,0 +1,11 @@
+{
+  "description": "WordPress reusable blocks slug → ID mapping. Use these block slugs in block-template-config.json with block_type='wp:block' to reference saved reusable blocks.",
+  "endpoint": "/wp-json/wp/v2/blocks",
+  "reference_format": "<!-- wp:block {\"ref\":ID} /-->",
+  "site_url": "https://yourblog.com",
+  "last_fetched": null,
+  "total_blocks": 0,
+  "reusable_blocks": {},
+  "note": "This file is automatically populated by running: python3 scripts/fetch_reusable_blocks.py",
+  "instructions": "After setting up your .env file with WordPress credentials, run the fetch_reusable_blocks.py script to download your site's reusable blocks. This should be run whenever you add or update reusable blocks in WordPress."
+}
